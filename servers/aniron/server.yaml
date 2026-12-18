@@ -1,0 +1,19 @@
+name: aniron
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: ai
+  tags:
+    - ai
+    - llm
+    - models
+    - pricing
+    - remote
+about:
+  title: Aniron
+  description: Browse Aniron's AI model catalog and prices, estimate request cost, and check your credit balance.
+  icon: https://www.google.com/s2/favicons?domain=aniron.ai&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://mcp.aniron.ai/mcp
